@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E '\\\\.\\(ts|js|json|md|yml|yaml\\)$|^\\\\.')",
+      "Bash(npm run:*)",
+      "Bash(taskkill:*)",
+      "Bash(curl -s --max-time 20 -X POST http://localhost:3001/api/auth/register -H \"Content-Type: application/json\" -d '{\"\"username\"\":\"\"player1\"\",\"\"password\"\":\"\"secret123\"\"}')",
+      "Bash(curl -v --max-time 10 -X POST http://localhost:3001/api/auth/register -H \"Content-Type: application/json\" -d '{\"\"\"\"username\"\"\"\":\"\"\"\"tester\"\"\"\",\"\"\"\"password\"\"\"\":\"\"\"\"pass123\"\"\"\"}')",
+      "Bash(netstat -ano)",
+      "Bash(findstr \":3000 :3001\")",
+      "Bash(findstr LISTENING)",
+      "Bash(cmd /c \"taskkill /PID 40532 /F & taskkill /PID 23688 /F & taskkill /PID 19104 /F\")",
+      "Bash(cmd /c \"taskkill /PID 40532 /F\")",
+      "Bash(cmd /c \"taskkill /PID 23688 /F\")",
+      "Bash(cmd /c \"taskkill /PID 19104 /F\")",
+      "Bash(cmd /c \"taskkill /PID 40532 /F 2>&1\")",
+      "Bash(powershell -Command \"Stop-Process -Id 40532,23688,19104 -Force -ErrorAction SilentlyContinue; Write-Host 'done'\")",
+      "Bash(powershell -Command \"netstat -ano | Select-String ':3000|:3001' | Select-String 'LISTENING'\")"
+    ]
+  }
+}
